@@ -4,6 +4,22 @@ Run a bounded totals task once, diagnose bad input, then run the same task manua
 
 Requires Docker, kind and kubectl. Work from this folder with unused lab names. All resources stay in a disposable local cluster; no cloud account is needed.
 
+## Type along from a clean starter
+
+The completed files in this folder run as-is. To write the demonstrated manifests yourself,
+copy `starter` into a **new** folder and keep the completed files as a reference.
+Run these commands from this repository lesson folder:
+
+```sh
+mkdir -p ~/tutorials
+mkdir ~/tutorials/kubernetes-jobs
+cp -a starter/. ~/tutorials/kubernetes-jobs/
+cd ~/tutorials/kubernetes-jobs
+```
+
+Create the missing files in Neovim while following the video. The commands below
+use the completed manifests; run them after authoring those files.
+
 ## Prepare the image and cluster
 
 ```sh
