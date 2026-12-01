@@ -16,6 +16,7 @@ Kubernetes on a laptop first, then production. Each tutorial has its own folder 
 | 10 — One-off and scheduled Jobs | [Walkthrough and files](10-jobs-and-cronjobs/) | Video in production |
 | 11 — Read one named ConfigMap with RBAC | [Walkthrough and files](11-rbac-service-accounts/) | Video in production |
 | 12 — CKA 2026 practice exam | [Walkthrough and files](12-cka-practice-exam/) | Video in production |
+| 13 — Node maintenance: cordon, drain and disruption budgets | [Walkthrough and files](13-node-maintenance/) | Video in production |
 
 ```bash
 git clone https://github.com/varcodefather/kubernetes101.git
