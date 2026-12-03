@@ -1,0 +1,38 @@
+```yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ai-web
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: ai-web
+  template:
+    spec:
+      containers:
+      - name: web
+        image: nginx:alpine
+        ports:
+        - containerPort: 80
+        resources:
+          requests:
+            cpu: 100m
+            memory: 64Mi
+          limits:
+            cpu: 200m
+            memory: 128Mi
+```
+
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: ai-web
+spec:
+  selector:
+    app: ai-web
+  ports:
+  - port: 8080
+    targetPort: 80
+```

@@ -1,0 +1,5 @@
+Write Kubernetes multi-document YAML only, without Markdown fences or explanations.
+Create exactly two resources in namespace ai-lab:
+1. An apps/v1 Deployment named ai-web with two replicas of nginx:alpine. Nginx listens on port 80. Use app: ai-web for the Deployment selector and Pod labels. Name the container web and declare containerPort 80. Set CPU request 100m and memory request 64Mi; CPU limit 200m and memory limit 128Mi.
+2. A v1 Service named ai-web, type ClusterIP, selecting app: ai-web. Expose Service port 8080 and send traffic to targetPort 80.
+Do not create a Namespace or any other resources.
